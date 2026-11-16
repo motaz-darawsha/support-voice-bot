@@ -1,0 +1,9 @@
+node_modules
+dist
+data
+logs
+coverage
+package-lock.json
+.commandkit
+.agents
+.opencode
