@@ -29,10 +29,16 @@ coverage/
 .DS_Store
 Thumbs.db
 
-# Tooling-managed skill installs and local agent tooling (not part of the app).
-# The project's own CommandKit/OpenCode skills live under .opencode/skills if
-# used locally; tooling lockfiles are local and re-creatable.
+# Agent/AI tooling and working notes (not part of the app).
 .agents/
+.agent/
 .opencode/
+.cursor/
+.continue/
 skills-lock.json
 .run-logs/
+AGENTS.md
+**/AGENTS.md
+CLAUDE.md
+**/CLAUDE.md
+specs/

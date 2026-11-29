@@ -1,6 +1,6 @@
 {
   "name": "discord-support-voice-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Multi-guild Discord support voice bot: monitored voice channel, batched audio playback, Components V2 notifications, cooldowns and SQLite persistence.",
   "license": "MIT",
