@@ -63,4 +63,4 @@ SQLite persistence.
   @discordjs/voice, ESLint/Prettier, Vitest test suites (unit/integration/
   security) and a `verify` script (typecheck, lint, format check, test, build).
 
-[1.0.0]: https://github.com/motaz-darawsha/discord-support-voice-bot/releases/tag/v1.0.0
+[1.0.0]: https://github.com/motaz-darawsha/support-voice-bot/releases/tag/v1.0.0
